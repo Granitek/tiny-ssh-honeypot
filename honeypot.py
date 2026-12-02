@@ -40,7 +40,7 @@ class FakeSSH(paramiko.ServerInterface):
     def check_auth_password(self, username, password):
         log_event(event="login_attempt", src_ip=self.ip,
                   username=username, password=password)
-        return paramiko.AUTH_FAILED  # zawsze odmawiamy
+        return paramiko.AUTH_FAILED  # always deny
 
 
 def handle(client, addr):
@@ -64,7 +64,7 @@ def main():
     sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     sock.bind((HOST, PORT))
     sock.listen(100)
-    print(f"[*] Honeypot nasłuchuje na {PORT}")
+    print(f"[*] Honeypot listens on port {PORT}")
     while True:
         client, addr = sock.accept()
         threading.Thread(target=handle, args=(client, addr), daemon=True).start()

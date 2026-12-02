@@ -2,11 +2,11 @@ import json
 from collections import Counter, defaultdict, deque
 from datetime import datetime, timedelta, timezone
 
-# Konfiguracja
+# Configuration
 THRESHOLD = 10
 WINDOW_SECONDS = 60
 
-# Wczytanie logów
+# Reading logs
 with open("honeypot.jsonl", encoding="utf-8") as f:
     events = [json.loads(line) for line in f if line.strip()]
 
@@ -29,7 +29,7 @@ print("Top hasła:", Counter(
 ).most_common(5))
 
 
-# DETEKCJA BRUTE FORCE
+# Brute Force Detection
 attempts_by_ip = defaultdict(list)
 
 for event in logins:
@@ -45,7 +45,7 @@ for ip, tss in attempts_by_ip.items():
     window = deque()
 
     for ts in tss:
-        # Usuń próby starsze niż 60 sekund
+        # Attempts > 60 seconds
         while window and (
             ts - window[0]
         ).total_seconds() > WINDOW_SECONDS:
@@ -66,16 +66,14 @@ for ip, tss in attempts_by_ip.items():
             alerts.append(alert)
             print(
                 f"[ALERT] BRUTE FORCE: {ip} "
-                f"- {len(window)} prób w 60 sekund"
+                f"- {len(window)} attempts in 60 seconds"
             )
 
-            # Nie generuj kolejnego alertu dla tego samego
-            # IP w tym samym oknie analizy
             break
 
-print(f"\nWykryte alerty: {len(alerts)}")
+print(f"\nDetected alerts: {len(alerts)}")
 
 
-# Zapis alertów
+# Savings alerts
 with open("alerts.json", "w", encoding="utf-8") as f:
     json.dump(alerts, f, indent=4, ensure_ascii=False)
