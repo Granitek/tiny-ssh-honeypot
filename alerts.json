@@ -1,0 +1,10 @@
+[
+    {
+        "src_ip": "127.0.0.1",
+        "attempts": 11,
+        "window_seconds": 60,
+        "first_seen": "2026-12-02T04:52:37.798977+00:00",
+        "last_seen": "2026-12-02T04:52:37.908629+00:00",
+        "mitre_attack": "T1110 - Brute Force"
+    }
+]

@@ -1,0 +1,43 @@
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 46622, "ts": "2026-12-02T04:49:51.967136+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "password", "ts": "2026-12-02T04:51:34.245468+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "pass", "ts": "2026-12-02T04:51:36.519661+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "123", "ts": "2026-12-02T04:51:37.522982+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:51:37.523803+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 58306, "ts": "2026-12-02T04:52:11.654232+00:00"}
+{"event": "error", "src_ip": "127.0.0.1", "detail": "", "ts": "2026-12-02T04:52:11.654974+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:11.655078+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 58318, "ts": "2026-12-02T04:52:11.698214+00:00"}
+{"event": "error", "src_ip": "127.0.0.1", "detail": "Error reading SSH protocol banner", "ts": "2026-12-02T04:52:11.701457+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:11.701593+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33010, "ts": "2026-12-02T04:52:37.532187+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.578695+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33028, "ts": "2026-12-02T04:52:37.790798+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33026, "ts": "2026-12-02T04:52:37.791284+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33032, "ts": "2026-12-02T04:52:37.791733+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33030, "ts": "2026-12-02T04:52:37.793271+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "root", "password": "qwerty", "ts": "2026-12-02T04:52:37.798977+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.800534+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33062, "ts": "2026-12-02T04:52:37.800758+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "123456", "ts": "2026-12-02T04:52:37.802485+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "password", "ts": "2026-12-02T04:52:37.810518+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "admin", "ts": "2026-12-02T04:52:37.820574+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "admin", "password": "qwerty", "ts": "2026-12-02T04:52:37.830654+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33072, "ts": "2026-12-02T04:52:37.840968+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.841188+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "test", "password": "123456", "ts": "2026-12-02T04:52:37.843147+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "root", "password": "admin", "ts": "2026-12-02T04:52:37.848769+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "root", "password": "password", "ts": "2026-12-02T04:52:37.848943+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "root", "password": "123456", "ts": "2026-12-02T04:52:37.849288+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.851027+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33082, "ts": "2026-12-02T04:52:37.851426+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.851925+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.851994+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33084, "ts": "2026-12-02T04:52:37.852038+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.852165+00:00"}
+{"event": "connection", "src_ip": "127.0.0.1", "src_port": 33096, "ts": "2026-12-02T04:52:37.852394+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "test", "password": "qwerty", "ts": "2026-12-02T04:52:37.856831+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.857870+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "test", "password": "password", "ts": "2026-12-02T04:52:37.908629+00:00"}
+{"event": "login_attempt", "src_ip": "127.0.0.1", "username": "test", "password": "admin", "ts": "2026-12-02T04:52:37.908889+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.909431+00:00"}
+{"event": "disconnect", "src_ip": "127.0.0.1", "ts": "2026-12-02T04:52:37.909901+00:00"}
